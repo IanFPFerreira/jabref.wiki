@@ -21,6 +21,6 @@ No repositório, adicionei os casos testes para o método "unquote" da classe "S
 | 4 | ```"aaaaaa", 'a'``` | ```"aaa"``` |
 | 5 | ```"a", 'a'``` | ```""``` |
 | 6 | ```":::a:::", 'a'``` | ``````"::::::"`````` |
-| 6 | ```"a:aa:a:a:aa:a:a", 'a'``` | ```":a:::a::"``` |
+| 7 | ```"a:aa:a:a:aa:a:a", 'a'``` | ```":a:::a::"``` |
 
 
